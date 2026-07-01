@@ -107,6 +107,4 @@ Values chosen via the network profile selector at launch override the config fil
 
 Net Guard modifies your system firewall rules automatically. Use it only on networks and systems you own or have explicit permission to monitor and defend. Test thresholds carefully (start with the Custom profile on a non-critical network) before relying on it in production — overly aggressive thresholds can block legitimate traffic.
 
-## License
 
-MIT (or your preferred license — update this section as needed).
