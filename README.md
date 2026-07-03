@@ -2,6 +2,10 @@
 
 **Net Guard** is a cross-platform, terminal-based DoS/DDoS detection and auto-blocking tool written in Python. It sniffs live traffic with **Scapy**, detects abusive IPs using both burst and sustained rate analysis, automatically blocks them at the OS firewall level, and displays everything on a live **Rich** dashboard.
 
+<img width="1361" height="508" alt="Screenshot 2026-07-01 131644" src="https://github.com/user-attachments/assets/7c3b2625-75f3-4094-9759-71d0a36edd40" />
+<img width="1365" height="767" alt="Screenshot 2026-07-01 131554" src="https://github.com/user-attachments/assets/ce89925f-2f51-4fa0-baa6-1122b222e1a1" />
+
+
 ```
 ┌────────────────────────────────────────────┐
 │              Net Guard — Status             │
